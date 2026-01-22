@@ -1,0 +1,7 @@
+{
+    "version": "1.0.1",
+    "released_date": "2026-01-22",
+    "changelog": "- Correction du bug de recherche\n- Nouveau ticket ticket thermique 80mm",
+    "download_url": "https://ton-site-ou-drive.com/setup.exe",
+    "minimum_version": "1.0.0"
+}
